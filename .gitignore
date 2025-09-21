@@ -1,0 +1,7 @@
+*.o
+*.d
+*.elf
+*.efi
+*.txt
+.cache
+compile_commands.json
